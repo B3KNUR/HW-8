@@ -1,0 +1,16 @@
+.details-image {
+  width: 260px;
+  border-radius: 8px;
+  margin: 18px 0;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.details-info {
+  line-height: 1.6;
+  max-width: 600px;
+  padding: 5px;
+}
+
+.back-wrapper {
+  margin-bottom: 16px;
+}

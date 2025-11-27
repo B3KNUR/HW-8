@@ -1,0 +1,11 @@
+.home-container {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.home-image {
+  max-width: 90%;
+  border-radius: 10px;
+  margin: 25px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}

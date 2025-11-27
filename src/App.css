@@ -1,0 +1,13 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.card {
+  padding: 1.5em;
+}
+
+.read-the-docs {
+  color: #777;
+}

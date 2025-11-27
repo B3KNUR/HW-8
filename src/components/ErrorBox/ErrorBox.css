@@ -1,0 +1,8 @@
+.error-box {
+  background-color: #ffe5e5;
+  border-left: 4px solid #ff4d4d;
+  padding: 12px;
+  color: #b30000;
+  border-radius: 4px;
+  font-size: 15px;
+}
